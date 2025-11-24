@@ -1,16 +1,42 @@
-# new_task
+# Mini Tasks App
 
-A new Flutter project.
+A Flutter application demonstrating login with OTP, dashboard navigation, REST API integration, local caching with Hive, and state management using GetX.
+
+---
+
+## Features
+
+- **Login Screen** with mobile number validation and OTP (mock) authentication.
+- **Dashboard** displaying user info and menu cards.
+- **Posts List** fetched from `jsonplaceholder.typicode.com` API.
+- **Pull-to-refresh** and **offline support** with cached data using Hive.
+- Clean UI following Material Design 3.
+- State management and navigation powered by GetX.
+
+---
+
+## Architecture
+
+- MVVM-inspired structure using GetX Controllers as ViewModels.
+- Models represent data (e.g., `Post`).
+- Views are Flutter widgets/screens.
+- Hive for local data persistence.
+- HTTP package for API calls.
+
+---
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK installed ([flutter.dev](https://flutter.dev))
+- Android Studio / VS Code or preferred IDE
+- Device or emulator to run the app
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repo:
+
+   ```bash
+   git clone https://github.com/Sreashna/mini_task.git
+   cd mini_task
